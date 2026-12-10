@@ -5,11 +5,11 @@ import {getStorage} from 'firebase/storage';
 
 
 const firebaseConfig = {
-  apiKey: "AIzaSyDawTmxVKgHG0a7tPgq4PXTk9fdlsyupW8",
-  authDomain: "allendelivery-b0abc.firebaseapp.com",
-  projectId: "allendelivery-b0abc",
-  storageBucket: "allendelivery-b0abc.appspot.com",
-  messagingSenderId: "49913758493",
+   apiKey: "AIzaSyDawTmxVKgHG0a7tPgq4PXTk9fdlsyupW8",
+   authDomain: "allendelivery-b0abc.firebaseapp.com",
+   projectId: "allendelivery-b0abc",
+   storageBucket: "allendelivery-b0abc.appspot.com",
+   messagingSenderId: "49913758493",
   appId: "1:49913758493:web:bccbdb41d84e3a8a1217f4",
   measurementId: "G-9ZVSW08P69"
 };
