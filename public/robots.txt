@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://allendeliveryservice.org/sitemap.xml
+Sitemap: https://globalexpresscompany.org/sitemap.xml
