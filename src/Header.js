@@ -80,7 +80,7 @@ function Header() {
         <div className='navbar'>
             <Link to={'/'} className='desk_header_logo' >
                 <img className='desk_header_img' src={logo} alt='/logo' />
-                <h3>Allen Delivery </h3>
+                <h3>Global Express</h3>
             </Link>
 
             
