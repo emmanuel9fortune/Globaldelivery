@@ -153,13 +153,13 @@ const Pdffile=()=>{
 
             <View style={styles.fst_writeups}>
               <Text style={styles.min} >{info?.tracker.time}</Text>
-              <Text>Allen Delivery Service | Invoice</Text>
+              <Text>Global Express Company| Invoice</Text>
             </View>
 
             <View style={styles.header_subbod}>
               <View style={styles.header_bod}>
                 <Image style={styles.imag} src={logo} />
-                <Text style={styles.name}>Allen Delivery Service</Text>
+                <Text style={styles.name}>Global Express Company</Text>
                 <Text>Tracking Number : {info?.tracker.trackid}</Text>
               </View>
 
@@ -171,10 +171,10 @@ const Pdffile=()=>{
 
           <View style={styles.mid_text}>
           <Text style={styles.copy}>Certified True Copy</Text>
-          <Text>Allen Delivery Service</Text>
+          <Text>Global Express Company</Text>
           <Text>Address : USA, CANADA, UK, ASIA & EUROPE</Text>
-          <Text>Mail : support@allendeliveryservice.org</Text>
-          <Text>Company Website : https://allendeliveryservice.org</Text>
+          <Text>Mail : support@globalexpresscompany.org</Text>
+          <Text>Company Website : https://globalexpresscompany.org</Text>
           </View>
 
 
@@ -183,7 +183,7 @@ const Pdffile=()=>{
               <Text style={styles.tit}>FROM(SENDER)</Text>
               <Text style={styles.mid_boxsub}>{info?.tracker.sendersname}</Text>
               <Text style={styles.titt}>Address : {info?.tracker.senderslocation}</Text>
-              <Text style={styles.titt}>Origin Office : Allen Delivery Service </Text>
+              <Text style={styles.titt}>Origin Office : Global Express Company</Text>
             </View>
 
             <View style={styles.mid_box}>
