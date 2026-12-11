@@ -21,13 +21,13 @@ function Bottom() {
     <div className='reach'>
       <div className='bttmsh'> </div>
       <div className='reach_body'>
-        <h3>Allen Delivery Service</h3>
-        <p>Allen Delivery Service was established to cater for domestic 
+        <h3>Global Express Company</h3>
+        <p>Global Express Company was established to cater for domestic 
         and commercial shipping world wide with our 
         headquartered in and Branches all over the world.</p>
 
         <h4>For enquiries, send mails to</h4>
-        <p>support@allendeliveryservice.org</p>
+        <p>support@globalexpresscompany.org</p>
 
         <h3>You can also contact us at</h3>
         <p>Consultant Office: 163-10 Sareung-ro, Jingeon-eup, Namyangju-si, Gyeonggi-do, South Korea</p>
