@@ -124,8 +124,8 @@ function Homebody() {
           <div className='glassbod'>
             <Public id='wrld' />
             <div>
-            <h1>A. D. S</h1>
-            <h3>Allen Delivery Service</h3>
+            <h1>G. E. C</h1>
+            <h3>Global Express Company</h3>
             </div>
           </div>
          </div>
