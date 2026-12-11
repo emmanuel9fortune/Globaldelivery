@@ -42,7 +42,7 @@ function Header() {
             
         <Link to={'/'} className='desk_header_logo' >
             <img className='desk_header_img' src={logo} alt='/logo' />
-            <h3>Allen Delivery Service</h3>
+            <h3>Global Express Company</h3>
         </Link>
 
         <div className='links'>
